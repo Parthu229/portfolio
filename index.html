@@ -1,63 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B Lakshmi Kanth Reddy - Portfolio</title>
+  <style>
+    /* Reset & Basic */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f9f9f9; color: #333; }
+    a { text-decoration: none; color: #0077cc; }
+    h1, h2 { color: #222; }
+
+    /* Navbar */
+    nav { position: fixed; top: 0; left: 0; width: 100%; background: #222; color: #fff; display: flex; justify-content: center; padding: 15px; z-index: 1000; }
+    nav a { color: #fff; margin: 0 15px; font-weight: bold; transition: 0.3s; }
+    nav a:hover { color: #00c3ff; }
+
+    /* Sections */
+    section { padding: 80px 20px; max-width: 1000px; margin: auto; }
+    section:nth-child(even) { background: #fff; }
+    section:nth-child(odd) { background: #f1f1f1; }
+
+    /* Hero */
+    #home { text-align: center; padding-top: 120px; }
+    #home h1 { font-size: 2.5em; margin-bottom: 10px; }
+    #home p { font-size: 1.2em; color: #555; }
+
+    /* Lists */
+    ul { list-style: none; margin: 10px 0; }
+    ul li { margin-bottom: 8px; }
+
+    /* Contact */
+    .contact-info a { display: block; margin: 5px 0; }
+
+    /* Footer */
+    footer { text-align: center; padding: 20px; background: #222; color: #fff; }
+  </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
 
-    <!-- Home Section -->
-    <section id="home">
-        <h1>Your Name</h1>
-        <p>Minimalistic Portfolio | Web Developer</p>
-    </section>
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#internship">Internship</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Write a short bio about yourself here. Your background, interests, or anything you want visitors to know.</p>
-    </section>
+  <!-- Hero -->
+  <section id="home">
+    <h1>B Lakshmi Kanth Reddy</h1>
+    <p>Aspiring Software Engineer | Passionate about Problem Solving & Development</p>
+  </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>Projects</h2>
-        <p>Coming soon!</p>
-    </section>
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Aspiring Software Engineer with a strong foundation in Data Structures and Algorithms (DSA) and proficiency in Java. 
+      Passionate about problem-solving and software development, eager to contribute to innovative projects while gaining 
+      real-world experience in a dynamic environment.
+    </p>
+  </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Other skills you want to add</li>
-        </ul>
-    </section>
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><b>VelTech Rangarajan Dr Sagunthala R&D University</b> – B.Tech CSE (CGPA: 8.7) – 2022–Present</li>
+      <li><b>Sri Chaitanya</b> – MPC (85%) – 2020–2022</li>
+      <li><b>Kiddys High School</b> – Primary Education (90%) – 2019</li>
+    </ul>
+  </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
-        <p>LinkedIn / GitHub: Add links here</p>
-    </section>
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><b>Languages:</b> Python, JavaScript</li>
+      <li><b>Frameworks:</b> HTML5, CSS3, JavaScript</li>
+      <li><b>Developer Tools:</b> VS Code, Eclipse</li>
+    </ul>
+  </section>
 
-    <footer>
-        <p>© 2025 Your Name</p>
-    </footer>
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li><b>House Price Prediction using Advanced Regression (Jan 2025)</b>  
+      Built models using Multiple, Polynomial, and Lasso regression; evaluated with RMSE & R².</li>
+      <li><b>Phishing Website Detection (2024)</b>  
+      Machine learning model using Random Forest, SVM, and Logistic Regression to detect phishing sites.</li>
+    </ul>
+  </section>
 
-    <script src="script.js"></script>
+  <!-- Internship -->
+  <section id="internship">
+    <h2>Internship</h2>
+    <p><b>AI and Machine Learning Intern – Teachnook Academy (Jun–Aug 2023)</b></p>
+    <ul>
+      <li>Learned Python, HTML, CSS</li>
+      <li>Implemented ML algorithms in real-world scenarios</li>
+      <li>Worked with mentors on hands-on projects</li>
+    </ul>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Mastering Data Structure and Algorithms – Infosys</li>
+      <li>Graph Data Structure for CP – Infosys</li>
+      <li>Machine Learning Using Python – Teachnook Academy</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:banapuramlakshmikanthreddy@gmail.com">banapuramlakshmikanthreddy@gmail.com</a></p>
+      <p>Phone: <a href="tel:+919390294013">+91-9390294013</a></p>
+      <p>GitHub: <a href="https://github.com/Parthu229" target="_blank">github.com/Parthu229</a></p>
+      <p>LinkedIn: (Add your LinkedIn link here)</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 B Lakshmi Kanth Reddy | Portfolio</p>
+  </footer>
+
+  <!-- Smooth Scroll JS -->
+  <script>
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
 </body>
 </html>
